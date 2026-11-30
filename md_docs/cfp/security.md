@@ -6,7 +6,7 @@ search:
 # 安全方向 SCI / CCF 投稿手册
 
 > 面向:网络安全 / AI 安全 / 隐私保护 / 可信 AI 方向的研究生与青年教师
-> 版本:v1(2026-07)· 征稿清单更新至 2026-11-23 · 由公众号数据管线整理,事实性信息均经官网核实,核实日期随文标注
+> 版本:v1(2026-07)· 征稿清单更新至 2026-11-30 · 由公众号数据管线整理,事实性信息均经官网核实,核实日期随文标注
 > ⚠️ 免责:截稿、APC、出版模式随时可能调整,投稿前务必以官网为准;本手册不做中介、不承诺录用。
 
 🔍 本手册由公众号维护,每周三/周日推送筛选后的征稿速递(安全方向优先标注),扫码关注:
@@ -32,13 +32,14 @@ search:
 ## 三、当前在征·安全方向征稿清单(每月自动刷新)
 
 <!-- AUTO:SEC_CFP:BEGIN 由 tools/build_master_table.py 自动刷新,勿手改 -->
-> 数据日期:2026-11-23 · A 类安全征稿 70 条 + CCF 安全会议 16 个(截稿常调整,以官网为准)
+> 数据日期:2026-11-30 · A 类安全征稿 72 条 + CCF 安全会议 15 个(截稿常调整,以官网为准)
 
 ### 期刊特刊(A 类安全,按截稿排序)
 
 | 截稿 | 征稿官网 | 期刊(分区·IF) | 特刊 | 中文简介 | 客座编辑 | 学科 |
 |---|---|---|---|---|---|---|
 | 2026-11-30 | [Elsevier](https://www.sciencedirect.com/special-issue/334111/legal-frameworks-technical-challenges-and-regulatory-design-for-governing-general-purpose-ai-systems) | Computer Law & Security Review(3区·IF3.2) | Legal Frameworks, Technical Challenges, and Regulatory Desig… | 融合法律与技术，研究通用AI系统的治理框架、技术特性及支撑监管的计算工具。 | Davide Audrito, Livio Robaldo, R… | computer/core |
+| 2026-11-30 | [Elsevier](https://www.sciencedirect.com/special-issue/335523/the-ifoss-legacy-advancing-trustworthy-digital-forensics-in-the-era-of-ai-and-global-standards) | Forensic Science International-Digital Investigation(3区·IF2.2) | The IFOSS Legacy: Advancing Trustworthy Digital Forensics in… | 纪念IFOSS的可信数字取证专刊,关注AI时代取证解释的复杂性、生成式AI相关证据与国际标准。 | Luca Guarnera, Sebastiano Battia… | 计算机：信息系统 |
 | 2026-11-30 | [Elsevier](https://www.sciencedirect.com/special-issue/328321/security-and-efficiency-for-llm-based-edge-intelligence) | JOURNAL OF SYSTEMS ARCHITECTURE(3区·IF4.1) | Security and Efficiency for LLM-Based Edge Intelligence | 研究大模型边缘智能的安全与效率问题，关注本地数据处理带来的新型安全风险。 | Meikang Qiu, Wenqi Wei | 计算机：硬件 |
 | 2026-11-30 | [Springer](https://link.springer.com/collections/bacdicffbh) | EMPIRICAL SOFTWARE ENGINEERING(2区·IF3.6) | Software Security Testing (SECUTE 2026) | 研究软件安全测试的新方法与技术，重点在自动化、管理和演进安全测试用例，以提升复杂系统全生命周期的安全保障。 | Coen De Roover PhD, Emanuele Ian… | 计算机：软件工程 |
 | 2026-11-30 | [Springer](https://link.springer.com/collections/bhbihdfafb) | Innovations in Systems and Software Engineering(4区·IF1.4) | Software Quality, Reliability, and Security: Innovation and … | 研究关键领域软件的可靠性、安全性与抗攻击能力，重点关注故障预防、安全防护及可靠运行的理论与方法。 | Jin Song Dong Ph.D, W. Eric Wong… | 计算机：软件工程 |
@@ -50,6 +51,7 @@ search:
 | 2026-12-01 | [IEEE](https://www.computer.org/digital-library/magazines/sp/cfp-one-decade-gdpr-challenges) | IEEE SECURITY & PRIVACY(4区·IF3.1) | Special Issue on One Decade of GDPR – Contributions to Data … | 回顾GDPR十年对全球数据保护的标杆影响，探讨数据主体权利及合规挑战。 | — | 计算机：信息系统 |
 | 2026-12-04 | [Springer](https://link.springer.com/collections/eadadbijdh) | Cryptography and Communications-Discrete-Structures Boolean Functions and Sequences(3区·IF1.1) | Cyber Security Cryptology and Machine Learning in Communicat… | 邀稿/信息较少 | Yehuda Afek Ph.D | 计算机：理论方法 |
 | 2026-12-10 | [Elsevier](https://www.sciencedirect.com/special-issue/336916/software-engineering-for-trustworthy-systems-and-advanced-applications) | JOURNAL OF SYSTEMS AND SOFTWARE(2区·IF4.1) | Software Engineering for Trustworthy Systems and Advanced Ap… | 可信系统与先进应用的软件工程,面向SEAA 2026及更广社区,关注数据与AI驱动的复杂智能软件系统。 | Christian Berger, Verena Klös | 计算机：软件工程 |
+| 2026-12-11 | [Elsevier](https://www.sciencedirect.com/special-issue/338286/the-battle-for-data-availability-under-european-digital-rulebooks-anonymisation-reuse-and-the-future-of-personal-data) | Computer Law & Security Review(3区·IF3.2) | The Battle for Data Availability under European Digital Rule… | 欧盟数字规则下的数据可用性，研究匿名化、数据再利用、数据访问义务与个人数据界定，平衡创新与基本权利保护。 | Sophie Stalla-Bourdillon, Henry … | computer/core |
 | 2026-12-15 | [IEEE](https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/security-and-privacy-multimodal-embodied-iot) | IEEE COMMUNICATIONS MAGAZINE(2区·IF8.3) | Security and Privacy of Multimodal Embodied IoT | 关注多模态具身物联网安全与隐私，涉及智能交通、协作机器人等系统中感知通信计算融合的风险。 | Amit Kumar Singh (Lead Guest Edi… | 工程：电子与电气 |
 | 2026-12-15 | [IEEE](https://www.comsoc.org/publications/journals/ieee-lnet/cfp/security-and-privacy-emerging-communication-technologies-generative-ai-era) | IEEE NETWORK(3区·IF6.3) | Security and Privacy in Emerging Communication Technologies:… | 生成式AI时代新兴通信技术的安全与隐私,涵盖5G/6G、边缘计算与物联网的零信任架构及物理层窃听、干扰防护。 | after the Special Issue submissi… | 计算机：硬件 |
 | 2026-12-16 | [Springer](https://link.springer.com/collections/fgbahfbegf) | Journal of King Saud University-Computer and Information Sciences(2区·IF6.1) | Leveraging Data Mining Techniques for Enhancing Cybersecurit… | 采用数据挖掘的聚类、分类、关联规则和异常检测等方法，结合人工智能与机器学习，实现网络威胁的智能早期发现与自动响… | Prof. Mustapha Bouakkaz PhD | 计算机：信息系统 |
@@ -118,7 +120,6 @@ search:
 | CCF-B | [CCF会议](https://dsn2027-berlin.github.io/) | DSN | 2026-12-02 | June 22-25, 2027 · Berlin, Germany | 关注可靠系统与网络，研究容错计算、安全关键系统、网络可靠性及系统弹性等方向。 |
 | CCF-B | [CCF会议](https://ches.iacr.org/2027/) | CHES | 2027-01-15 | September 6 - 9, 2027 · Cancún, Mexico | 聚焦密码硬件与嵌入式系统安全，涵盖密码算法实现、侧信道攻击与防护等研究。 |
 | CCF-B | [CCF会议](https://www.ieee-security.org/TC/CSF2027/) | CSFW | 2027-01-28 | September 13-17, 2027 · Tokyo, Japan | 聚焦计算机安全理论基础，涵盖安全协议、形式化方法、隐私保护及系统安全验证等前沿研究。 |
-| CCF-C | [CCF会议](https://www.codaspy.org/2027/) | CODASPY | 2026-11-23 | June 14-17, 2027 · Fort Collins, Colorado, USA | ACM 数据与应用安全隐私会议,聚焦数据安全、隐私保护与应用层防护机制。 |
 | CCF-C | [CCF会议](https://acisp.org/) | ACISP | 2026-11-30 | July 7-10, 2027 · Melbourne, Australia | 澳大利亚信息安全与隐私会议,涵盖密码学、系统安全与隐私保护技术。 |
 | CCF-C | [CCF会议](https://blocksys.info/2027/) | BlockSys | 2026-11-30 | April 9-11, 2027 · Foshan, China | 区块链、人工智能与可信系统会议,关注区块链技术、智能合约、AI 融合应用与可信系统设计。 |
 | CCF-C | [CCF会议](https://petsymposium.org/cfp27.php) | PETS | 2026-11-30 | July 19-24, 2027 · Delft, The Netherlands | 专注于隐私增强技术，涵盖匿名通信、数据保护及隐私度量等研究。 |
