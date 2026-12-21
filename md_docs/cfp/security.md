@@ -6,7 +6,7 @@ search:
 # 安全方向 SCI / CCF 投稿手册
 
 > 面向:网络安全 / AI 安全 / 隐私保护 / 可信 AI 方向的研究生与青年教师
-> 版本:v1(2026-07)· 征稿清单更新至 2026-12-14 · 由公众号数据管线整理,事实性信息均经官网核实,核实日期随文标注
+> 版本:v1(2026-07)· 征稿清单更新至 2026-12-21 · 由公众号数据管线整理,事实性信息均经官网核实,核实日期随文标注
 > ⚠️ 免责:截稿、APC、出版模式随时可能调整,投稿前务必以官网为准;本手册不做中介、不承诺录用。
 
 🔍 本手册由公众号维护,每周三/周日推送筛选后的征稿速递(安全方向优先标注),扫码关注:
@@ -32,17 +32,12 @@ search:
 ## 三、当前在征·安全方向征稿清单(每月自动刷新)
 
 <!-- AUTO:SEC_CFP:BEGIN 由 tools/build_master_table.py 自动刷新,勿手改 -->
-> 数据日期:2026-12-14 · A 类安全征稿 63 条 + CCF 安全会议 8 个(截稿常调整,以官网为准)
+> 数据日期:2026-12-21 · A 类安全征稿 58 条 + CCF 安全会议 11 个(截稿常调整,以官网为准)
 
 ### 期刊特刊(A 类安全,按截稿排序)
 
 | 截稿 | 征稿官网 | 期刊(分区·IF) | 特刊 | 中文简介 | 客座编辑 | 学科 |
 |---|---|---|---|---|---|---|
-| 2026-12-15 | [IEEE](https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/security-and-privacy-multimodal-embodied-iot) | IEEE COMMUNICATIONS MAGAZINE(2区·IF8.3) | Security and Privacy of Multimodal Embodied IoT | 研究多模态具身物联网的安全通信与可靠传输，涵盖端、边、云协同中的隐私保护、身份认证和访问控制。 | Amit Kumar Singh (Lead Guest Edi… | 工程：电子与电气 |
-| 2026-12-15 | [IEEE](https://www.comsoc.org/publications/journals/ieee-lnet/cfp/security-and-privacy-emerging-communication-technologies-generative-ai-era) | IEEE NETWORK(3区·IF6.3) | Security and Privacy in Emerging Communication Technologies:… | 关注生成式 AI 对 5G／6G、边缘计算和物联网安全的影响，涵盖零信任、隐私保护与威胁检测。 | after the Special Issue submissi… | 计算机：硬件 |
-| 2026-12-15 | [IEEE](https://www.computer.org/digital-library/magazines/sp/cfp-one-decade-gdpr-challenges) | IEEE SECURITY & PRIVACY(4区·IF3.1) | Special Issue on One Decade of GDPR – Contributions to Data … | 回顾《通用数据保护条例》对个人数据权利、处理者问责和全球隐私治理的影响，讨论执行经验与未来挑战。 | : Simone Fischer-Hübner , Karlst… | 计算机：信息系统 |
-| 2026-12-16 | [Springer](https://link.springer.com/collections/fgbahfbegf) | Journal of King Saud University-Computer and Information Sciences(2区·IF6.1) | Leveraging Data Mining Techniques for Enhancing Cybersecurit… | 研究如何从网络日志、终端和云环境数据中识别攻击迹象，涵盖聚类、分类、关联规则挖掘、实时异常检测和威胁预测。 | Xu An Wang; Nasser-Eddine Rikli | 计算机：信息系统 |
-| 2026-12-20 | [Springer](https://link.springer.com/collections/ieijcfgahf) | MOBILE NETWORKS & APPLICATIONS(4区·IF2) | Emerging Security and Privacy in CPS and Communication Netwo… | 聚焦信息物理系统与通信网络融合中的新兴安全与隐私问题，涵盖网络攻击与取证、密码应用、物理层安全及隐私通信等方向… | Yinzhi Cao; Bo Luo; Weizhi Meng | 计算机：硬件 |
 | 2026-12-30 | [Springer](https://link.springer.com/collections/cjjaiacijh) | EURASIP Journal on Image and Video Processing(4区·IF1.8) | AI-enabled Secure and Efficient Coding and Delivery for Emer… | 研究人工智能辅助的视觉媒体压缩和传输，涵盖学习型编码、低延迟流媒体、隐私保护通信及效率与安全的权衡。 | Anthony TRIOUX; Yi Liu; Marco Ca… | 工程：电子与电气 |
 | 2026-12-30 | [Springer](https://link.springer.com/collections/eaigfhifeb) | Peer-to-Peer Networking and Applications(4区·IF2.6) | Blockchain-Integrated P2P Frameworks for Secure Data Sharing… | 探讨区块链与点对点框架融合实现安全数据共享，覆盖去中心化金融、非同质化代币及供应链等场景，关注透明度、信任与防… | Barbara Guidi; Andrea Michienzi;… | 计算机：信息系统 |
 | 2026-12-31 | [Elsevier](https://www.sciencedirect.com/special-issue/331510/advanced-theories-and-practices-for-trustworthy-hybrid-human-agentic-ai-empowered-engineering-systems-risk-reliability-explainability-and-accountability-in-a-global-vuca-world) | ADVANCED ENGINEERING INFORMATICS(1区·IF9.9) | Advanced Theories and Practices for Trustworthy Hybrid Human… | 研究人机混合智能工程系统的可信性，涉及AI安全、风险、可解释性与问责机制。 | Ching-Hung Lee; Chun-Hsien Chen;… | 计算机：人工智能 |
@@ -106,14 +101,17 @@ search:
 
 | 等级 | 征稿官网 | 会议 | 下一截稿 | 会期 · 地点 | 简介 |
 |---|---|---|---|---|---|
+| CCF-A | [CCF会议](https://www.sigsac.org/ccs/CCS2027/) | CCS | 2027-01-15 | October 11-15, 2027 · Atlanta, USA | 涵盖计算机与通信安全研究，涉及系统安全、网络安全、密码学、隐私保护与安全协议等主题。 |
 | CCF-A | [CCF会议](https://www.usenix.org/conference/usenixsecurity27) | USENIX Security | 2027-01-26 | August 11-13, 2027 · Denver, CO, USA | 研讨系统安全前沿，覆盖操作系统、网络、隐私及机器学习安全等领域。 |
+| CCF-B | [CCF会议](https://www.esorics2027.org/) | ESORICS | 2027-01-08 | September 13-15, 2027 · Vienna, Austria | 聚焦计算机安全领域研究，涵盖系统安全、网络安全、密码应用、隐私保护与安全协议等主题。 |
 | CCF-B | [CCF会议](https://ches.iacr.org/2027/) | CHES | 2027-01-15 | September 6 - 9, 2027 · Cancún, Mexico | 聚焦密码硬件与嵌入式系统安全，涵盖密码算法实现、侧信道攻击与防护等研究。 |
 | CCF-B | [CCF会议](https://www.ieee-security.org/TC/CSF2027/) | CSFW | 2027-01-28 | September 13-17, 2027 · Tokyo, Japan | 聚焦计算机安全理论基础，涵盖安全协议、形式化方法、隐私保护及系统安全验证等前沿研究。 |
-| CCF-C | [CCF会议](https://icdf2c.eai-conferences.org/2027/) | ICDF2C | 2026-12-15 | June 25-27, 2027 · New York, USA | 数字取证与网络犯罪会议,关注取证分析方法与网络犯罪调查技术。 |
-| CCF-C | [CCF会议](https://ifipsec.org/) | SEC | 2026-12-15 | June 14-16, 2027 · Linköping University, Linköping, Sweden | IFIP 信息安全国际会议,涵盖网络与系统安全、隐私保护、密码应用与安全管理。 |
 | CCF-C | [CCF会议](https://acns2027.isg.rhul.ac.uk/) | ACNS | 2027-01-21 | June 28 - July 1, 2027 · Royal Holloway, Egham, UK | 应用密码学与网络安全会议，研究密码学算法、协议设计及网络系统安全防护技术。 |
+| CCF-C | [CCF会议](https://blocksys.info/2027/) | BlockSys | 2027-01-31 | April 9-11, 2027 · Foshan, China | 区块链、人工智能与可信系统会议,关注区块链技术、智能合约、AI 融合应用与可信系统设计。 |
 | CCF-C | [CCF会议](https://securecomm.eai-conferences.org/2027/) | SecureComm | 2027-02-01 | October 15-18, 2027 · Hefei, China | 通信网络安全与隐私会议,关注网络攻击防御、协议安全与隐私保护。 |
 | CCF-C | [CCF会议](https://www.sacmat.org/2027/) | SACMAT | 2027-02-12 | July 19-21, 2027 · Durham, England, United Kingdom | ACM 访问控制模型与技术会议,聚焦授权模型、策略规范与访问控制实现。 |
+| CCF-C | [CCF会议](https://petsymposium.org/cfp27.php) | PETS | 2027-02-28 | July 19-24, 2027 · Delft, The Netherlands | 专注于隐私增强技术，涵盖匿名通信、数据保护及隐私度量等研究。 |
+| CCF-C | [CCF会议](https://acisp.org/) | ACISP | 2027-03-01 | July 7-10, 2027 · Melbourne, Australia | 澳大利亚信息安全与隐私会议,涵盖密码学、系统安全与隐私保护技术。 |
 <!-- AUTO:SEC_CFP:END -->
 
 ## 四、综述(Survey)专门渠道(2026-06/07 核实)

@@ -5,7 +5,7 @@ search:
 
 # 计算机/AI 在征征稿总表
 
-> 更新日期:2026-12-14 · 期刊特刊 382 条 + CCF 在征会议 65 个
+> 更新日期:2026-12-21 · 期刊特刊 355 条 + CCF 在征会议 97 个
 > 期刊等级 = 2025 中科院分区;「方向」列:A=安全/可信AI/隐私核心(优先看),B=计算机/AI 基本盘,C=交叉(已从严筛)。
 > ⚠️ 信息仅供参考,截稿日期可能调整,投稿前请务必以官网为准核实投稿范围、截稿时间与版面费(APC)。
 
@@ -17,17 +17,10 @@ search:
 
 ## 一、期刊特刊(按出版商)
 
-### Elsevier(99 条)
+### Elsevier(92 条)
 
 | 截稿 | 征稿官网 | 期刊(分区·IF) | 特刊 | 中文简介 | 客座编辑 | 方向 | 学科 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-14 | [Elsevier](https://www.sciencedirect.com/special-issue/337336/the-bridge-between-high-performance-computing-and-large-astronomical-instruments-past-present-and-future-prospects) | JOURNAL OF PARALLEL AND DISTRIBUTED COMPUTING(3区·IF4) | The bridge between High Performance Computing and Large Astronomi… | 高性能计算与大型天文设施的结合,汇集并行算法、异构架构和AI框架在天文数据处理中的应用。 | Damien Gratadour, Florina Ciorba, Ol… | C | 计算机：理论方法 |
-| 2026-12-15 | [Elsevier](https://www.sciencedirect.com/special-issue/338105/next-generation-control-autonomy-and-learning-for-marine-robotic-and-ocean-systems) | ANNUAL REVIEWS IN CONTROL(2区·IF10.7) | Next-Generation Control, Autonomy, and Learning for Marine Roboti… | 海洋机器人与海洋系统的下一代控制、自主与学习,涵盖感知导航、多智能体协同与水下作业。 | Enrica Zereik; Marco Bibuli; Andrea … | C | 自动化与控制系统 |
-| 2026-12-15 | [Elsevier](https://www.sciencedirect.com/special-issue/333679/bridging-ai-automation-and-sustainability-in-software-testing-ast-2026-selected-papers) | JOURNAL OF SYSTEMS AND SOFTWARE(2区·IF4.1) | Bridging AI, Automation, and Sustainability in Software Testing (… | 探讨AI时代软件测试自动化，关注鲁棒、可解释且资源感知的测试生成与执行方法。 | Breno Miranda, Andy A Zaidman. Marku… | B | 计算机：软件工程 |
-| 2026-12-15 | [Elsevier](https://www.sciencedirect.com/special-issue/329018/beneficial-noise-processing-in-multimodal-signal-processing) | SIGNAL PROCESSING(2区·IF3.7) | Beneficial Noise Processing in Multimodal Signal Processing | 探索多模态信号处理中的有益噪声，聚焦时序数据与人工智能交叉的新兴领域。 | Hongyuan Zhang, Xuelong Li, Feiping … | B | 工程：电子与电气 |
-| 2026-12-15 | [Elsevier](https://www.sciencedirect.com/special-issue/334709/energy-aware-artificial-intelligence-theory-algorithms-and-systems) | Sustainable Computing-Informatics & Systems(3区·IF5.7) | Energy-aware Artificial Intelligence: Theory, Algorithms, and Sys… | 研究低能耗AI理论与算法，解决深度学习在资源受限环境下的高碳排放问题。 | Mohammad Sultan Mahmud, Xiuqiang He,… | B | 计算机：硬件 |
-| 2026-12-15 | [Elsevier](https://www.sciencedirect.com/special-issue/333970/special-issue-in-honour-of-maxime-crochemore-80th-s-birthday) | Theoretical Computer Science(4区·IF1) | Special Issue in Honour of Maxime Crochemore 80th’s Birthday | 聚焦组合模式匹配算法，涵盖大规模数据分析、生物信息学及压缩数据处理等前沿应用。 | Golnaz Badkobeh, Thierry Lecroq | B | 计算机：理论方法 |
-| 2026-12-20 | [Elsevier](https://www.sciencedirect.com/special-issue/332845/applications-of-nurbs-in-architectural-geometry) | COMPUTER AIDED GEOMETRIC DESIGN(4区·IF1.7) | Applications of NURBS in Architectural Geometry | 纪念NURBS50周年，探讨其在建筑几何建模、分析与建造中的应用进展。 | Konstantinos Gavriil, Caitlin Muelle… | C | 计算机：软件工程 |
 | 2026-12-31 | [Elsevier](https://www.sciencedirect.com/special-issue/331510/advanced-theories-and-practices-for-trustworthy-hybrid-human-agentic-ai-empowered-engineering-systems-risk-reliability-explainability-and-accountability-in-a-global-vuca-world) | ADVANCED ENGINEERING INFORMATICS(1区·IF9.9) | Advanced Theories and Practices for Trustworthy Hybrid Human Agen… | 研究人机混合智能工程系统的可信性，涉及AI安全、风险、可解释性与问责机制。 | Ching-Hung Lee; Chun-Hsien Chen; Chu… | A | 计算机：人工智能 |
 | 2026-12-31 | [Elsevier](https://www.sciencedirect.com/special-issue/330311/incremental-learning-algorithms-applications) | APPLIED SOFT COMPUTING(2区·IF6.6) | Incremental Learning: Algorithms & Applications | 探讨增量学习算法与应用，解决数据流场景下模型持续学习与灾难性遗忘问题。 | Catarina Moreira, Sahraoui Dhelim, X… | B | 计算机：人工智能 |
 | 2026-12-31 | [Elsevier](https://www.sciencedirect.com/special-issue/329524/geoscience-large-language-models-and-knowledge-graphs) | Applied Computing and Geosciences(3区·IF3.2) | Geoscience Large Language Models and Knowledge Graphs | 融合大语言模型与知识图谱，变革地学数据管理与知识发现范式。 | Chengbin Wang, Qinjun Qiu, Xiaohui J… | B | 计算机：跨学科应用; 地球科 |
@@ -121,21 +114,10 @@ search:
 | 2027-10-01 | [Elsevier](https://www.sciencedirect.com/special-issue/334473/analysis-and-design-of-hybrid-systems-2027) | Nonlinear Analysis-Hybrid Systems(3区·IF4.1) | Analysis and Design of Hybrid Systems 2027 | 研究连续与离散动态交互的混合系统，结合AI与机器学习工具，支撑信息物理系统建模与设计。 | Giordano Pola; Jana Tumova | B | 自动化与控制系统 |
 | 2027-12-31 | [Elsevier](https://www.sciencedirect.com/special-issue/335739/algorithms-in-logic-and-artificial-intelligence-essays-dedicated-to-stefan-szeider-on-the-occasion-of-his-60th-birthday) | Computer Science Review(1区·IF12.7) | Algorithms in Logic and Artificial Intelligence: Essays Dedicated… | 聚焦逻辑与人工智能领域的算法进展，涵盖SAT求解、模型检验及AI驱动问题的算法发展。 | Robert Ganian; Friedrich Slivovsky. | B | 计算机：信息系统 |
 
-### Springer(162 条)
+### Springer(151 条)
 
 | 截稿 | 征稿官网 | 期刊(分区·IF) | 特刊 | 中文简介 | 客座编辑 | 方向 | 学科 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-15 | [Springer](https://link.springer.com/collections/efjfedbbfd) | EURASIP Journal on Advances in Signal Processing(4区·IF1.9) | Advances in Signal Processing and Machine Learning for Localizati… | 面向可重构智能表面、分布式大规模MIMO与多传感器系统的定位与感知，征稿信号处理与机器学习方法，涵盖波束成形、稀疏定位、… | Angelo Coluccia; Alessio Fascista; G… | B | 工程：电子与电气 |
-| 2026-12-15 | [Springer](https://link.springer.com/collections/ccgjeicabb) | Genetic Programming and Evolvable Machines(4区·IF0.9) | Special Issue on the Emergence of Modularity and Self-Organizatio… | 研究模块化与自组织如何影响运行效率、基因型和表型的发现以及可解释性，涵盖通信、组件集成与元胞自动机等模块形成和交互机制。 | Malcolm Iain Heywood; Stephen Kelly | B | 计算机：人工智能 |
-| 2026-12-15 | [Springer](https://link.springer.com/collections/fdhgfjgaae) | INTERNATIONAL JOURNAL OF COMPUTER VISION(2区·IF9.3) | Social, Emotional, and Cognitive Visual Intelligence | 聚焦从视觉数据推断情感、意图、信念等人类内部状态，涵盖社会互动理解与情境化动作建模，推动视觉理解从可观察实体识别走向以人… | Reginald Adams, Jr.; Amy LaViers; Ji… | B | 计算机：人工智能 |
-| 2026-12-15 | [Springer](https://link.springer.com/collections/jhcijacdgf) | REAL-TIME SYSTEMS(4区·IF1.3) | Special Issue on Predictability and Resource Management in Modern… | 聚焦现代实时系统在异构动态平台上的时序可预测性与资源管理，涵盖WCET分析、调度、内存与加速器分配及自适应执行。 | Angeliki Kritikakou | B | 计算机：理论方法 |
-| 2026-12-16 | [Springer](https://link.springer.com/collections/fgbahfbegf) | Journal of King Saud University-Computer and Information Sciences(2区·IF6.1) | Leveraging Data Mining Techniques for Enhancing Cybersecurity Thr… | 研究如何从网络日志、终端和云环境数据中识别攻击迹象，涵盖聚类、分类、关联规则挖掘、实时异常检测和威胁预测。 | Xu An Wang; Nasser-Eddine Rikli | A | 计算机：信息系统 |
-| 2026-12-18 | [Springer](https://link.springer.com/collections/jdhbbejeeb) | International Journal of Social Robotics(2区·IF3.7) | Social Robotics and Embodied AI: New Frontiers in Remote Presence… | 研究融合人工智能、触觉反馈与多模态接口的机器人化身远程临场，涉及远程机器人、共享自主、人机交互及医疗、教育、灾害响应等应… | Sara Falcone | B | 机器人学 |
-| 2026-12-20 | [Springer](https://link.springer.com/collections/hgdhggfbih) | COMPUTING(4区·IF2.8) | AI-Driven Modeling and Analysis for Wireless and Mobile Healthcar… | 征稿关注AI驱动的无线与移动医疗系统的计算问题，涵盖无线传感网、体域网、边缘智能、建模仿真与可信AI，强调系统安全、性能… | Richard Chbeir; Ernesto Damiani; Gab… | B | 计算机：理论方法 |
-| 2026-12-20 | [Springer](https://link.springer.com/collections/iffihijiag) | Journal of Big Data(2区·IF6.4) | LLM-Augmented Multimodal Data Fusion for Large-Scale Data Analysi… | 探索利用大语言模型的推理与语义能力增强多模态数据融合，研究跨模态语义对齐、异构表示学习及大规模数据分析的可扩展融合架构。 | Amin Beheshti PhD | B | 计算机：理论方法 |
-| 2026-12-20 | [Springer](https://link.springer.com/collections/ieijcfgahf) | MOBILE NETWORKS & APPLICATIONS(4区·IF2) | Emerging Security and Privacy in CPS and Communication Networks | 聚焦信息物理系统与通信网络融合中的新兴安全与隐私问题，涵盖网络攻击与取证、密码应用、物理层安全及隐私通信等方向，征集新方… | Yinzhi Cao; Bo Luo; Weizhi Meng | A | 计算机：硬件 |
-| 2026-12-20 | [Springer](https://link.springer.com/collections/iaiffbgcbf) | SOFTWARE QUALITY JOURNAL(4区·IF2.3) | Quantum Software Quality | 针对量子与混合量子—经典软件系统，探讨质量保障、测试调试、验证及维护演化等软件工程方法与工具。 | Samuel Sepulveda; Ricardo Pérez-Cast… | B | 计算机：软件工程 |
-| 2026-12-20 | [Springer](https://link.springer.com/collections/gdhjcfggaa) | WORLD WIDE WEB-INTERNET AND WEB INFORMATION SYSTEMS(4区·IF3.4) | Agentic Artificial Intelligence for Web Information Systems (WSI) | 研究面向Web信息系统的智能体人工智能，涉及智能体架构、知识检索、多智能体协作与可信部署等，强调智能体与Web系统协同设… | Mahmoud Barhamgi; Hua Wang; Xin Wang… | B | 计算机：信息系统 |
 | 2026-12-30 | [Springer](https://link.springer.com/collections/cjjaiacijh) | EURASIP Journal on Image and Video Processing(4区·IF1.8) | AI-enabled Secure and Efficient Coding and Delivery for Emerging … | 研究人工智能辅助的视觉媒体压缩和传输，涵盖学习型编码、低延迟流媒体、隐私保护通信及效率与安全的权衡。 | Anthony TRIOUX; Yi Liu; Marco Cagnaz… | A | 工程：电子与电气 |
 | 2026-12-30 | [Springer](https://link.springer.com/collections/ihjfcebdfb) | EURASIP Journal on Image and Video Processing(4区·IF1.8) | Computational Imaging in the AI Era: Efficient Coding and Represe… | 征稿关注AI时代计算成像中的高效编码与表示技术，涵盖深度学习压缩、生成对抗网络图像表示、实时处理及其在医学影像、自动驾驶… | Wei Zhou; Aladine Chetouani | B | 工程：电子与电气 |
 | 2026-12-30 | [Springer](https://link.springer.com/collections/hfgbffihjb) | INFORMATION SYSTEMS FRONTIERS(3区·IF6.2) | Special Issue: Artificial Intelligence, Affective Computing and V… | 结合深度学习与情感计算分析大规模视频流，涵盖视频理解、情感与参与度识别、多模态融合及流式人工智能部署，服务智能信息系统。 | Luigi Gallo; Andrea Generosi; Valeri… | B | 计算机：信息系统 |
@@ -288,17 +270,10 @@ search:
 | 滚动 | [Springer](https://link.springer.com/collections/jhacheaade) | Software and Systems Modeling(3区·IF3.2) | Regular Papers | 刊载软件与系统建模领域的常规研究论文，报告原创性研究成果。 | — | B | 计算机：软件工程 |
 | 滚动 | [Springer](https://link.springer.com/collections/cadfbiedii) | Software and Systems Modeling(3区·IF3.2) | Tool Papers | 征集软件与系统建模创新工具论文，须说明工具重要性、经验教训、可用性及实际应用场景。 | — | B | 计算机：软件工程 |
 
-### IEEE(64 条)
+### IEEE(57 条)
 
 | 截稿 | 征稿官网 | 期刊(分区·IF) | 特刊 | 中文简介 | 客座编辑 | 方向 | 学科 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-15 | [IEEE](https://www.comsoc.org/publications/magazines/ieee-communications-magazine/cfp/security-and-privacy-multimodal-embodied-iot) | IEEE COMMUNICATIONS MAGAZINE(2区·IF8.3) | Security and Privacy of Multimodal Embodied IoT | 研究多模态具身物联网的安全通信与可靠传输，涵盖端、边、云协同中的隐私保护、身份认证和访问控制。 | Amit Kumar Singh (Lead Guest Editor)… | A | 工程：电子与电气 |
-| 2026-12-15 | [IEEE](https://ieee-iotj.org/wp-content/uploads/2026/07/AI_Agent_Enabled.pdf) | IEEE Internet of Things Journal(2区·IF8.9) | AI Agent Enabled Small-Large Model Collaboration for Internet of … | 征集资源受限物联网中的大小模型协同研究，关注端侧推理、边云任务分配及延迟、能耗和通信成本。 | Yijing Lin, Keke Gai, Mona Jaber, Ei… | B | 计算机：信息系统 |
-| 2026-12-15 | [IEEE](https://www.comsoc.org/publications/journals/ieee-lnet/cfp/security-and-privacy-emerging-communication-technologies-generative-ai-era) | IEEE NETWORK(3区·IF6.3) | Security and Privacy in Emerging Communication Technologies: The … | 关注生成式 AI 对 5G／6G、边缘计算和物联网安全的影响，涵盖零信任、隐私保护与威胁检测。 | after the Special Issue submission d… | A | 计算机：硬件 |
-| 2026-12-15 | [IEEE](https://www.comsoc.org/publications/magazines/ieee-network/cfp/towards-intellicise-agent-communication-networks-autonomous-integration-and-evolution-humans-and-networks) | IEEE NETWORK(3区·IF6.3) | Towards Intellicise Agent Communication Networks: Autonomous Inte… | 研究支持自主智能体的通信网络，包括分布式架构、意图识别、语义互操作及人与网络的协同演化。 | Rui Meng (Lead Guest Editor), Beijin… | B | 计算机：硬件 |
-| 2026-12-15 | [IEEE](https://www.computer.org/digital-library/magazines/sp/cfp-one-decade-gdpr-challenges) | IEEE SECURITY & PRIVACY(4区·IF3.1) | Special Issue on One Decade of GDPR – Contributions to Data Prote… | 回顾《通用数据保护条例》对个人数据权利、处理者问责和全球隐私治理的影响，讨论执行经验与未来挑战。 | : Simone Fischer-Hübner , Karlstad U… | A | 计算机：信息系统 |
-| 2026-12-15 | [IEEE](https://vtsociety.org/files/ieeevts/2026-07/call-for-papers_underwater_tvt_2026_v1-1.pdf) | IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY(2区·IF7.1) | Edge Intelligence and In-Network Computing for Connected Autonomo… | 面向联网自主水下航行器，征集边缘推理、网内数据融合、任务卸载与通信计算协同设计。 | Shahid Mumtaz (Lead), Nottingham Tre… | C | 工程：电子与电气 |
-| 2026-12-15 | [IEEE](https://www.ieeesmc.org/publications/transactions-on-computational-social-systems/call-for-papers-and-special-issues) | IEEE Transactions on Computational Social Systems(3区·IF4.9) | Human-Centric and Social Data–Driven Next-Generation Mobile Commu… | 利用移动轨迹、人群活动等社会数据改进移动网络，研究通感融合、网络部署和对场景变化的适应。 | Hsin-Hung Cho National Ilan Universi… | B | 计算机：控制论 |
 | 2026-12-28 | [IEEE](https://www.computer.org/digital-library/journals/tk/cfp-agentic-data-engineering) | IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING(1区·IF10.4) | Special Issue on Agentic Data Engineering: Foundations, Systems, … | 研究数据及知识工程与自主智能体的双向促进，涵盖方法、系统与基准；投稿须有明确的数据或知识工程贡献。 | Yongxin Tong , Beihang University, C… | B | 计算机：人工智能 |
 | 2026-12-30 | [IEEE](https://www.computer.org/digital-library/journals/ta/tac-multimodal-reasoning-language) | IEEE Transactions on Affective Computing(1区·IF9.8) | Special Issue on When Affective Computing Meets Multimodal Large … | 研究多模态语言模型与推理模型如何理解、生成情感信息，以及在具身交互和情感计算中的评测。 | : Zheng Lian, Tongji University (Lea… | B | 计算机：人工智能 |
 | 2026-12-31 | [IEEE](https://ieee-iotj.org/wp-content/uploads/2026/07/Fluid_Antenna_Systems.pdf) | IEEE Internet of Things Journal(2区·IF8.9) | Fluid Antenna Systems for Autonomous IoT: Agentic AI, Edge Intell… | 研究流体天线系统在物联网中的控制与配置，关注智能体、边缘推理和多址调度在动态环境中的应用。 | Tuo Wu, Kangda Zhi, Jie Tang, Maged … | B | 计算机：信息系统 |
@@ -410,11 +385,10 @@ search:
 | 2027-05-01 | [Wiley](https://onlinelibrary.wiley.com/page/journal/14680394/call-for-papers/si-2026-001323) | EXPERT SYSTEMS(4区·IF2.3) | Safe and Trustworthy Autonomous Systems in Real-World Environment… | 安全可信的自主系统:面向自动驾驶、机器人与具身智能体,研究开放环境下的安全性、可靠性、可解释性与泛化。 | — | A | 计算机：人工智能 |
 | 2027-05-31 | [Wiley](https://onlinelibrary.wiley.com/page/journal/14680394/call-for-papers/si-2026-001331) | EXPERT SYSTEMS(4区·IF2.3) | Multimodal Large Language Models and Agentic AI in Transportation | 交通领域的多模态大模型与智能体 AI:融合图像、激光雷达、轨迹与路网数据,用于自动驾驶与交通运营决策。 | — | C | 计算机：人工智能 |
 
-### IET(18 条)
+### IET(17 条)
 
 | 截稿 | 征稿官网 | 期刊(分区·IF) | 特刊 | 中文简介 | 客座编辑 | 方向 | 学科 |
 |---|---|---|---|---|---|---|---|
-| 2026-12-15 | [IET](https://ietresearch.onlinelibrary.wiley.com/hub/journal/17519640/call-for-papers/si-2026-000958) | IET Computer Vision(4区·IF1.3) | Annotation-Scarce Visual Learning: Methods and Benchmarks for Hum… | 标注稀缺的视觉学习,研究少标注条件下的人体姿态、手势与人脸分析方法及基准数据集。 | — | B | 计算机：人工智能 |
 | 2026-12-31 | [IET](https://ietresearch.onlinelibrary.wiley.com/hub/journal/17518636/homepage/call-for-papers/si-2026-000753) | IET Communications(4区·IF1.6) | 5G/5G-Advanced/6G Wireless Communication with Integrated AI, comp… | 融合AI、计算与感知的5G-A/6G无线通信,联合设计通感算一体化以提升频谱能效并降低时延。 | — | B | 工程：电子与电气 |
 | 2026-12-31 | [IET](https://ietresearch.onlinelibrary.wiley.com/hub/journal/17518652/homepage/call-for-papers/si-2026-000339) | IET Control Theory and Applications(4区·IF2.3) | Synergistic Learning, Optimization, and Control for Intelligent D… | 协同分布式学习与韧性控制，面向多智能体网络化系统，设计通信高效且抗网络攻击的方案。 | — | C | 自动化与控制系统 |
 | 2026-12-31 | [IET](https://ietresearch.onlinelibrary.wiley.com/hub/journal/26316315/homepage/call-for-papers/si-2026-000603) | IET Cyber-systems and Robotics(4区·IF2.8) | Artificial Intelligence and Field Robotics | 面向野外机器人的人工智能,涵盖感知、具身智能、学习型控制、决策及人机协作在非结构化环境中的应用。 | — | B | 自动化与控制系统 |
@@ -433,32 +407,39 @@ search:
 | 2027-10-31 | [IET](https://ietresearch.onlinelibrary.wiley.com/hub/journal/17518792/call-for-papers/si-2026-001314) | IET Radar Sonar and Navigation(4区·IF1.5) | Advances in Marine Perception: Remote Sensing and Underwater Acou… | 海洋感知:合成孔径雷达、高频地波雷达与水声探测,研究海杂波抑制、弱目标识别与多源遥感-声学融合。 | — | C | 工程：电子与电气 |
 | 2027-12-31 | [IET](https://ietresearch.onlinelibrary.wiley.com/hub/journal/17518652/homepage/call-for-papers/si-2026-001339) | IET Control Theory and Applications(4区·IF2.3) | Safe and Efficient Intelligent Control for Autonomous Vehicle Sys… | 自动驾驶车辆的智能控制:在不确定性与约束条件下兼顾行驶安全、能效与可靠性的学习型控制方法。 | — | C | 自动化与控制系统 |
 
-### SAGE(1 条)
-
-| 截稿 | 征稿官网 | 期刊(分区·IF) | 特刊 | 中文简介 | 客座编辑 | 方向 | 学科 |
-|---|---|---|---|---|---|---|---|
-| 2026-12-16 | [SAGE](https://www.semantic-web-journal.net/node/4035) | Semantic Web(3区·IF2.9) | Special Issue on Semantic Materials Science and Engineering (SMSE… | 利用本体、知识图谱与自动抽取技术，推动材料科学从数据驱动迈向可解释的知识驱动范式。 | — | C | 计算机：人工智能 |
-
 ## 二、CCF 在征会议
 
 | 等级 | 征稿官网 | 会议 | 下一截稿 | 会期 · 地点 | 领域 | 简介 |
 |---|---|---|---|---|---|---|
+| CCF-A | [CCF会议](https://www.vldb.org/2027/) | VLDB | 2027-01-01 | August 23 - August 27, 2027 · Athens, Greece | 数据库/数据挖掘/信息检索 | VLDB是超大型数据库国际会议，涵盖数据库系统、数据挖掘、信息检索等大规模数据管理技术。 |
 | CCF-A | [CCF会议](https://2027.aclweb.org/) | ACL | 2027-01-04 | August 20-22, 2027 · Kyoto, Japan | 人工智能 | 计算语言学协会年会,涵盖自然语言处理模型、语言理解与生成及大模型方法。 |
 | CCF-A | [CCF会议](https://conf.researchr.org/home/issta-2027) | ISSTA | 2027-01-11 | September 7-10, 2027 · Singapore | 软件工程/系统软件/PL | ACM SIGSOFT 软件测试与分析会议,关注测试、静态与动态分析及缺陷检测。 |
+| CCF-A | [CCF会议](https://www.sigsac.org/ccs/CCS2027/) | CCS | 2027-01-15 | October 11-15, 2027 · Atlanta, USA | 网络与信息安全 | 涵盖计算机与通信安全研究，涉及系统安全、网络安全、密码学、隐私保护与安全协议等主题。 |
+| CCF-A | [CCF会议](https://2028.sigmod.org/) | SIGMOD | 2027-01-17 | June 17-23, 2028 · Seoul, South Korea | 数据库/数据挖掘/信息检索 | ACM数据管理会议，聚焦数据库系统、数据挖掘、信息检索及大规模数据处理技术。 |
+| CCF-A | [CCF会议](https://hpdc.sci.utah.edu/2027/) | HPDC | 2027-01-18 | June 7-9, 2027 · Atlanta, GA, USA | 体系结构/并行/存储 | 聚焦高性能并行与分布式计算，涵盖并行算法、系统软件、集群计算、存储与可扩展架构等主题。 |
+| CCF-A | [CCF会议](https://atc.sigops.org/2027/) | SIGOPS ATC | 2027-01-19 | June 28-July 1, 2027 · Rennes, France | 体系结构/并行/存储 | 关注操作系统与系统软件研究，涵盖内核、虚拟化、存储、调度、可靠性与系统性能等主题。 |
 | CCF-A | [CCF会议](https://conferences.i-cav.org/2027/) | CAV | 2027-01-20 | July 21-23, 2027 · KIT, Amsterdam, The Netherlands | 计算机科学理论 | 计算机辅助验证会议,关注模型检验、定理证明与软硬件形式化验证。 |
-| CCF-A | [CCF会议](https://sigir2027.org/) | SIGIR | 2027-01-21 | July 18-24, 2027 · San Jose, California, USA | 数据库/数据挖掘/信息检索 | 信息检索研究与发展会议,涵盖检索模型、排序学习、推荐与检索增强生成。 |
+| CCF-A | [CCF会议](https://lics.siglog.org/lics27/) | LICS | 2027-01-21 | June 21-24, 2027 · Montréal, Canada | 计算机科学理论 | 聚焦计算机科学逻辑研究，涵盖逻辑与计算、形式化方法、类型论、自动推理与程序验证等主题。 |
+| CCF-A | [CCF会议](https://sigir2027.org/) | SIGIR | 2027-01-21 | July 20-22, 2027 · San Jose, California, USA | 数据库/数据挖掘/信息检索 | 信息检索研究与发展会议,涵盖检索模型、排序学习、推荐与检索增强生成。 |
 | CCF-A | [CCF会议](https://icml.cc/Conferences/2027) | ICML | 2027-01-22 | August 2-4, 2027 · Riocentro, Rio de Janeiro, Brazil | 人工智能 | 国际机器学习会议,涵盖机器学习理论与算法、深度学习、强化学习及其应用。 |
 | CCF-A | [CCF会议](https://www.usenix.org/conference/usenixsecurity27) | USENIX Security | 2027-01-26 | August 11-13, 2027 · Denver, CO, USA | 网络与信息安全 | 研讨系统安全前沿，覆盖操作系统、网络、隐私及机器学习安全等领域。 |
 | CCF-A | [CCF会议](https://s2027.siggraph.org/) | ACM SIGGRAPH | 2027-01-28 | August 8 - 12, 2027 · Anaheim, California | 图形学与多媒体 | 计算机图形学与交互技术旗舰会议,涵盖渲染、几何建模、动画、物理仿真与计算成像。 |
 | CCF-A | [CCF会议](https://conferences.sigcomm.org/sigcomm/2027/) | SIGCOMM | 2027-02-02 | August 8 - 12, 2027 · Bangkok, Thailand | 计算机网络 | 计算机通信旗舰会议,涵盖网络体系结构、协议、数据中心网络、网络测量与网络系统设计。 |
-| CCF-A | [CCF会议](https://2027.splashcon.org/track/splashoopsla2027) | OOPSLA | 2027-04-07 | October 10-15, 2027 · Prague, Czechia | 软件工程/系统软件/PL | 面向对象编程系统、语言与应用会议,涵盖编程语言设计与实现、程序分析与软件构造。 |
-| CCF-B | [CCF会议](https://icaps27.icaps-conference.org/) | ICAPS | 2026-12-14 | June 27 - July 2, 2027 · Columbia, SC, USA | 人工智能 | 自动规划与调度会议,关注规划算法、调度方法与序贯决策。 |
+| CCF-A | [CCF会议](https://conf.researchr.org/home/ase-2027) | ASE | 2027-03-10 | October 24-28, 2027 · El Paso, Texas, USA | 软件工程/系统软件/PL | 研究自动化软件工程，涵盖软件分析、测试、验证、修复及智能软件开发等主题。 |
+| CCF-A | [CCF会议](https://www.usenix.org/conference/fast28) | FAST | 2027-03-16 | February 28-March 1, 2028 · Seattle, WA, USA | 体系结构/并行/存储 | 聚焦文件与存储技术，涵盖存储系统设计、文件系统、数据保护与性能优化等方向。 |
+| CCF-A | [CCF会议](https://ieeevis.org/year/2027/welcome/) | IEEE VIS | 2027-03-31 | November 7-12, 2027 · Chicago, Illinois, USA | 图形学与多媒体 | 聚焦可视化与可视分析研究，涵盖信息可视化、科学可视化、可视分析及人机交互等主题。 |
+| CCF-A | [CCF会议](https://sc27.supercomputing.org/) | SC | 2027-04-01 | November 14-19, 2027 · Denver, Colorado, USA | 体系结构/并行/存储 | 涵盖高性能计算、网络、存储与数据分析，关注并行计算系统、大规模数据处理及相关应用。 |
+| CCF-A | [CCF会议](https://2027.splashcon.org/track/splashoopsla2027) | OOPSLA | 2027-04-07 | October 13-15, 2027 · Prague, Czechia | 软件工程/系统软件/PL | 面向对象编程系统、语言与应用会议,涵盖编程语言设计与实现、程序分析与软件构造。 |
+| CCF-A | [CCF会议](https://uist.acm.org/2027/) | UIST | 2027-04-07 | October 27-29, 2027 · VIECON - Vienna Congress & Convention Center, Vienna, Austria | 人机交互与普适计算 | 关注用户界面软件与技术，涵盖交互技术、界面工具、普适计算与人机交互系统研究。 |
+| CCF-B | [CCF会议](https://secon2027.ieee-secon.org/) | SECON | 2026-12-22 | May 5-7, 2027 · Lisbon, Portugal | 计算机网络 | 感知、通信与网络融合的智能物联网系统研究。 |
 | CCF-B | [CCF会议](https://2027.coling-iccl.org/) | COLING | 2026-12-23 | May 9-14 (in-person) and 6-7 (virtual), 2027 · Macau SAR, China / Online | 人工智能 | 国际计算语言学会议，涵盖自然语言处理、语料库语言学、机器翻译及语言资源建设等。 |
 | CCF-B | [CCF会议](https://2027.naacl.org/) | NAACL | 2026-12-23 | June 1-5, 2027 · San Francisco, California, USA | 人工智能 | 北美计算语言学协会年会，聚焦自然语言处理、计算语义、对话系统及多语言技术等研究。 |
 | CCF-B | [CCF会议](https://2027.ieeeicme.org/) | ICME | 2026-12-30 | July 13-17, 2027 · Xiamen, China | 图形学与多媒体 | IEEE 多媒体国际会议,涵盖多媒体信号处理、音视频分析、多模态理解与多媒体系统。 |
+| CCF-B | [CCF会议](https://www.esorics2027.org/) | ESORICS | 2027-01-08 | September 13-15, 2027 · Vienna, Austria | 网络与信息安全 | 聚焦计算机安全领域研究，涵盖系统安全、网络安全、密码应用、隐私保护与安全协议等主题。 |
 | CCF-B | [CCF会议](https://2027.ijcai.org/) | IJCAI | 2027-01-11 | August 7-13, 2027 · Kyoto, Japan | 人工智能 | 国际人工智能联合会议,覆盖机器学习、知识表示、规划、自然语言处理与多智能体等方向。 |
-| CCF-B | [CCF会议](https://nossdav.org/) | NOSSDAV | 2027-01-11 | TBD · Ghent, Belgium | 计算机网络 | 网络与操作系统音视频支持研讨会,关注流媒体传输、视频系统与服务质量。 |
-| CCF-B | [CCF会议](https://www.sigmetrics.org/sigmetrics2027/) | SIGMETRICS | 2027-01-11 | June 7-11, 2027 · Atlanta, Georgia, USA | 体系结构/并行/存储 | ACM测量与评估特别兴趣组会议，研究计算机系统性能测量、建模、分析与评估，涵盖网络、存储、分布式系统… |
+| CCF-B | [CCF会议](https://nossdav.org/2027/) | NOSSDAV | 2027-01-11 | April 2, 2027 · Ghent, Belgium | 计算机网络 | 网络与操作系统音视频支持研讨会,关注流媒体传输、视频系统与服务质量。 |
+| CCF-B | [CCF会议](https://www.sigmetrics.org/sigmetrics2027/) | SIGMETRICS | 2027-01-11 | June 7-10, 2027 · Atlanta, Georgia, USA | 体系结构/并行/存储 | ACM测量与评估特别兴趣组会议，研究计算机系统性能测量、建模、分析与评估，涵盖网络、存储、分布式系统… |
+| CCF-B | [CCF会议](https://icdcs2027.icdcs.org/) | ICDCS | 2027-01-13 | July 5-8, 2027 · Melbourne, Australia | 体系结构/并行/存储 | 关注分布式计算系统研究，涵盖分布式算法、系统架构、容错、资源管理与网络化计算等主题。 |
 | CCF-B | [CCF会议](https://www.iscb.org/ismbeccb2027/) | ISMB | 2027-01-14 | July 18-22, 2027 · Copenhagen, Denmark | 交叉/综合/新兴 | 分子生物学智能系统会议,关注计算生物学与生物信息学的算法、模型与数据分析。 |
 | CCF-B | [CCF会议](https://ches.iacr.org/2027/) | CHES | 2027-01-15 | September 6 - 9, 2027 · Cancún, Mexico | 网络与信息安全 | 聚焦密码硬件与嵌入式系统安全，涵盖密码算法实现、侧信道攻击与防护等研究。 |
 | CCF-B | [CCF会议](https://www.icwsm.org/2027/) | ICWSM | 2027-01-15 | TBD · Edinburgh, Scotland | 人机交互与普适计算 | AAAI 网络与社交媒体会议,关注社交网络数据分析、在线行为与计算社会科学。 |
@@ -467,47 +448,66 @@ search:
 | CCF-B | [CCF会议](https://spaa.acm.org/) | SPAA | 2027-01-29 | June 5 - June 11, 2027 · Atlanta, GA, USA | 体系结构/并行/存储 | ACM 并行算法与体系结构会议,关注并行与分布式算法、调度与并发数据结构。 |
 | CCF-B | [CCF会议](https://www.icmr2027.org/) | ICMR | 2027-01-31 | June 7-10, 2027 · Singapore | 图形学与多媒体 | 多媒体检索领域的国际学术会议，聚焦多模态内容分析与智能检索技术。 |
 | CCF-B | [CCF会议](https://sigops.org/s/conferences/hotos/2027/) | HotOS | 2027-02-01 | May 24-26, 2027 · Burghausen, Bavaria, Germany | 软件工程/系统软件/PL | USENIX 操作系统前沿议题研讨会,讨论操作系统与系统软件的新思路与争议问题。 |
+| CCF-B | [CCF会议](https://iwqos2027.ieee-iwqos.org/) | IWQoS | 2027-02-01 | June 7-9, 2027 · Atlanta, Georgia, United States | 计算机网络 | 关注网络与系统服务质量保障，涵盖服务质量管理、资源调度与性能优化等主题。 |
+| CCF-B | [CCF会议](https://computationalcomplexity.org/Archive/2027/cfp.html) | CCC | 2027-02-05 | July 19-22, 2027 · Seattle, Washington, USA | 计算机科学理论 | 聚焦计算复杂性理论，涵盖复杂性类、下界证明、算法与电路复杂性等研究主题。 |
+| CCF-B | [CCF会议](https://spmconf2027.github.io/) | SPM | 2027-02-07 | June 21-25, 2027 · Singapore | 图形学与多媒体 | 关注实体与物理建模，涵盖几何建模、计算机图形学、仿真与制造相关建模等主题。 |
 | CCF-B | [CCF会议](https://interspeech2027.org/) | InterSpeech | 2027-02-10 | August 29 - September 2, 2027 · São Paulo, Brazil | 图形学与多媒体 | 国际语音通信协会会议,涵盖语音识别与合成、说话人分析与口语语言处理。 |
+| CCF-B | [CCF会议](https://2027.ecoop.org/) | ECOOP | 2027-02-11 | June 28 - July 2, 2027 · Turin, Italy | 软件工程/系统软件/PL | 欧洲面向对象编程会议,关注编程语言设计、类型系统与程序分析。 |
 | CCF-B | [CCF会议](https://mobilehci.acm.org/2027/) | MobileHCI | 2027-02-17 | September 20-23, 2027 · Limassol, Cyprus | 人机交互与普适计算 | ACM 移动人机交互会议,关注移动与可穿戴设备的交互设计与用户研究。 |
 | CCF-B | [CCF会议](https://fscd-cade.science.ru.nl/) | CADE | 2027-02-22 | August 22-25, 2027 · Nijmegen, Netherlands | 计算机科学理论 | 自动演绎会议,关注自动定理证明、推理系统与逻辑求解技术。 |
+| CCF-B | [CCF会议](https://satisfiability.org/SAT27/) | SAT | 2027-02-22 | July 5-9, 2027 · Barcelona, Spain | 计算机科学理论 | 聚焦可满足性测试的理论与应用，涵盖SAT求解算法、证明复杂性及相关应用等主题。 |
 | CCF-B | [CCF会议](https://icfp27.sigplan.org/) | ICFP | 2027-02-25 | September 26 - October 1, 2027 · Nijmegen, Netherlands | 软件工程/系统软件/PL | 函数式编程会议,关注函数式语言设计、类型理论与程序实现技术。 |
+| CCF-B | [CCF会议](https://conferences.miccai.org/2027/en/) | MICCAI | 2027-02-25 | September 28-30, 2027 · Auckland, New Zealand | 交叉/综合/新兴 | 聚焦医学图像计算与计算机辅助干预，涵盖医学影像分析、手术导航、智能诊疗等交叉研究主题。 |
+| CCF-B | [CCF会议](https://conf.researchr.org/home/icsme-2027) | ICSME | 2027-02-26 | September 7-11, 2027 · Toronto, Canada | 软件工程/系统软件/PL | 软件维护与演化会议,关注遗留系统维护、重构与软件演化分析。 |
+| CCF-B | [CCF会议](https://www.auai.org/uai2027/) | UAI | 2027-02-26 | August 17-19, 2027 · Toronto, Canada | 人工智能 | 关注人工智能中的不确定性问题，涵盖概率推理、贝叶斯方法、决策理论与机器学习等主题。 |
 | CCF-B | [CCF会议](https://conf.researchr.org/home/RE-2027) | RE | 2027-03-01 | August 23-27, 2027 · Milan, Italy | 软件工程/系统软件/PL | IEEE 需求工程会议,关注需求获取、建模、验证与管理等需求工程理论与实践。 |
-| CCF-B | [CCF会议](https://conf.researchr.org/home/icsme-2027) | ICSME | 2027-03-05 | September 7-11, 2027 · Toronto, Canada | 软件工程/系统软件/PL | 软件维护与演化会议,关注遗留系统维护、重构与软件演化分析。 |
-| CCF-B | [CCF会议](https://ecai2027.org/) | ECAI | 2027-04-14 | October 2-7, 2027 · Athens, Greece | 人工智能 | 欧洲人工智能会议,涵盖知识表示、机器学习、多智能体与 AI 应用。 |
+| CCF-B | [CCF会议](https://ecmlpkdd.org/2027/) | ECML-PKDD | 2027-03-12 | August 30 - September 3, 2027 · Eindhoven, The Netherlands | 数据库/数据挖掘/信息检索 | 涵盖机器学习与知识发现的理论、方法及应用，涉及数据挖掘、模式识别与数据库分析等主题。 |
+| CCF-B | [CCF会议](https://conf.researchr.org/home/models-2027) | MoDELS | 2027-03-19 | TBD · Budapest, Hungary | 软件工程/系统软件/PL | 研究模型驱动工程与语言系统，涵盖建模方法、模型转换、领域特定语言及系统开发等主题。 |
+| CCF-B | [CCF会议](https://conferences.sigcomm.org/imc/2027/) | IMC | 2027-04-07 | Oct 25-29, 2027 · Atlanta, GA, USA | 计算机网络 | 互联网测量会议,关注网络流量、性能、安全与用户行为的测量方法、数据集与实证分析。 |
+| CCF-B | [CCF会议](https://recsys.acm.org/recsys27/) | RecSys | 2027-04-08 | August 23-27, 2027 · Honolulu, O‘ahu, Hawaii, USA | 数据库/数据挖掘/信息检索 | 聚焦推荐系统研究，涵盖推荐算法、用户建模、评估方法及推荐系统应用等主题。 |
 | CCF-B | [CCF会议](https://kr.org/KR2027/) | KR | 2027-04-28 | September 21-24, 2027 · Buenos Aires, Argentina | 人工智能 | 知识表示与推理原理会议,关注知识表示、逻辑推理、本体与非单调推理等方向。 |
+| CCF-B | [CCF会议](https://ecai2027.org/) | ECAI | 2027-04-30 | October 4-7, 2027 · Athens, Greece | 人工智能 | 欧洲人工智能会议,涵盖知识表示、机器学习、多智能体与 AI 应用。 |
+| CCF-B | [CCF会议](https://2028.sigmod.org/calls/pods-research/) | PODS | 2027-06-02 | June 17-23, 2028 · Seoul, South Korea | 数据库/数据挖掘/信息检索 | ACM 数据库系统原理会议,关注数据库理论、查询语言与数据管理的形式化基础。 |
+| CCF-B | [CCF会议](https://conferences.sigcomm.org/co-next/2027/#!/home) | CoNEXT | 2027-06-04 | December 6-9, 2027 (To be confirmed) · Rio de Janeiro, Brazil | 计算机网络 | 新兴网络实验与技术会议,关注网络体系结构、协议设计、网络测量与新型网络系统。 |
+| CCF-B | [CCF会议](https://middleware-conf.github.io/2027/) | Middleware | 2027-06-04 | December 13-17, 2027 · Kyoto, Japan | 软件工程/系统软件/PL | 聚焦中间件系统研究，涵盖分布式系统、云计算、服务计算及系统软件架构等主题。 |
 | CCF-B | [CCF会议](https://icdm2027-website.onrender.com/) | ICDM | 2027-06-06 | November 15-18, 2027 · Brisbane, Australia | 数据库/数据挖掘/信息检索 | IEEE 数据挖掘国际会议,涵盖数据挖掘算法、机器学习方法、大数据分析与应用。 |
-| CCF-C | [CCF会议](https://www.ets2027.co.uk/) | ETS | 2026-12-15 | May 24-28, 2027 · London, UK | 体系结构/并行/存储 | IEEE 欧洲测试会议,关注集成电路测试、可测性设计与可靠性验证。 |
-| CCF-C | [CCF会议](https://icdf2c.eai-conferences.org/2027/) | ICDF2C | 2026-12-15 | June 25-27, 2027 · New York, USA | 网络与信息安全 | 数字取证与网络犯罪会议,关注取证分析方法与网络犯罪调查技术。 |
-| CCF-C | [CCF会议](https://ifipsec.org/) | SEC | 2026-12-15 | June 14-16, 2027 · Linköping University, Linköping, Sweden | 网络与信息安全 | IFIP 信息安全国际会议,涵盖网络与系统安全、隐私保护、密码应用与安全管理。 |
-| CCF-C | [CCF会议](https://2027.eswc-conferences.org/) | ESWC | 2026-12-17 | May 23-27, 2027 · Limassol, Cyprus | 数据库/数据挖掘/信息检索 | 欧洲语义网会议,关注知识图谱、本体工程、语义技术与链接数据。 |
 | CCF-C | [CCF会议](https://gmp-conference-2027.github.io/gmp2027/) | GMP | 2026-12-21 | June 21-25, 2027 · Singapore | 图形学与多媒体 | 几何建模与处理会议,关注曲面建模、几何计算与离散几何处理方法。 |
+| CCF-C | [CCF会议](https://www.ets2027.co.uk/) | ETS | 2026-12-22 | May 24-27, 2027 · London, UK | 体系结构/并行/存储 | IEEE 欧洲测试会议,关注集成电路测试、可测性设计与可靠性验证。 |
 | CCF-C | [CCF会议](https://www.fccm.org/) | FCCM | 2027-01-17 | May 10-11, 2027 · Provo, Utah, USA | 体系结构/并行/存储 | 可编程定制计算机器会议,关注 FPGA 体系结构、可重构计算、硬件加速与设计工具。 |
 | CCF-C | [CCF会议](https://dis.acm.org/2027/) | DIS | 2027-01-18 | June 28 - July 2, 2027 · Stockholm, Sweden | 人机交互与普适计算 | ACM 交互系统设计会议,关注交互设计方法、用户体验与设计研究实践。 |
 | CCF-C | [CCF会议](https://acns2027.isg.rhul.ac.uk/) | ACNS | 2027-01-21 | June 28 - July 1, 2027 · Royal Holloway, Egham, UK | 网络与信息安全 | 应用密码学与网络安全会议，研究密码学算法、协议设计及网络系统安全防护技术。 |
 | CCF-C | [CCF会议](https://conf.researchr.org/home/ease-2027) | EASE | 2027-01-22 | June 15 - 18, 2027 · Hanoi, Vietnam | 软件工程/系统软件/PL | 软件工程评估与评测会议,关注实证软件工程、度量与实验评估方法。 |
+| CCF-C | [CCF会议](https://networking.ifip.org/2027/) | Networking | 2027-01-22 | June 13-16, 2027 · Dublin, Ireland | 计算机网络 | 聚焦计算机网络体系结构、协议设计、网络管理与性能分析等网络领域研究主题。 |
+| CCF-C | [CCF会议](https://www.computingfrontiers.org/2027/) | CF | 2027-01-25 | May 25-27, 2027 · Trento, Italy | 体系结构/并行/存储 | 涵盖计算前沿领域的体系结构、并行计算、存储系统及新型计算范式等研究主题。 |
 | CCF-C | [CCF会议](https://gecco-2027.sigevo.org/HomePage) | GECCO | 2027-01-25 | July 12-16, 2027 · Kraków, Poland | 人工智能 | 遗传与进化计算会议,关注进化算法、遗传编程、群体智能与进化优化方法。 |
 | CCF-C | [CCF会议](https://idc.acm.org/2027/) | IDC | 2027-01-25 | June 21-24, 2027 · Seattle, Washington, USA | 人机交互与普适计算 | 交互设计与儿童会议,关注面向儿童的交互技术、教育技术与以儿童为中心的设计研究。 |
 | CCF-C | [CCF会议](https://mdm2027.github.io/index.html) | MDM | 2027-01-25 | June 28 - July 1, 2027 · Hamilton, New Zealand | 数据库/数据挖掘/信息检索 | IEEE 移动数据管理会议,关注移动与时空数据管理、位置服务、物联网数据与移动计算。 |
-| CCF-C | [CCF会议](https://2027.worldhaptics.org/) | WHC | 2027-01-29 | July 12-15, 2027 · Boston, Massachusetts, USA | 人机交互与普适计算 | IEEE 世界触觉会议,关注触觉感知、力反馈设备与触觉交互技术。 |
+| CCF-C | [CCF会议](https://blocksys.info/2027/) | BlockSys | 2027-01-31 | April 9-11, 2027 · Foshan, China | 网络与信息安全 | 区块链、人工智能与可信系统会议,关注区块链技术、智能合约、AI 融合应用与可信系统设计。 |
 | CCF-C | [CCF会议](https://ieeecompsac.computer.org/2027/) | COMPSAC | 2027-01-31 | July 13-16, 2027 · Tokyo, Japan | 软件工程/系统软件/PL | 国际计算机软件与应用会议,涵盖软件工程、系统与应用等计算机技术主题。 |
 | CCF-C | [CCF会议](https://ijcnn.org/2027) | IJCNN | 2027-01-31 | June 14 - 18, 2027 · Cape Town, South Africa | 人工智能 | 聚焦神经网络与人工智能，涵盖深度学习、强化学习、神经计算及智能系统应用等研究。 |
 | CCF-C | [CCF会议](https://interact2027.org/) | INTERACT | 2027-02-01 | August 23-27, 2027 · Tallinn, Estonia | 人机交互与普适计算 | IFIP 人机交互会议,关注交互技术、可用性与以人为中心的系统设计。 |
 | CCF-C | [CCF会议](https://securecomm.eai-conferences.org/2027/) | SecureComm | 2027-02-01 | October 15-18, 2027 · Hefei, China | 网络与信息安全 | 通信网络安全与隐私会议,关注网络攻击防御、协议安全与隐私保护。 |
 | CCF-C | [CCF会议](https://www.cgs-network.org/casaxr27/) | CASA | 2027-02-04 | June 4-6, 2027 · Xi'an, China | 图形学与多媒体 | 计算机动画与社交智能体会议,关注角色动画、虚拟人、行为仿真与虚拟现实交互。 |
 | CCF-C | [CCF会议](https://conferences.graphicsinterface.org/2027) | GI | 2027-02-05 | June 15-18, 2027 · Winnipeg, Canada | 人机交互与普适计算 | Graphics Interface 会议,涵盖计算机图形学、人机交互与可视化研究。 |
+| CCF-C | [CCF会议](https://2027.worldhaptics.org/) | WHC | 2027-02-05 | July 13-16, 2027 · Boston, Massachusetts, USA | 人机交互与普适计算 | IEEE 世界触觉会议,关注触觉感知、力反馈设备与触觉交互技术。 |
 | CCF-C | [CCF会议](https://www.sacmat.org/2027/) | SACMAT | 2027-02-12 | July 19-21, 2027 · Durham, England, United Kingdom | 网络与信息安全 | ACM 访问控制模型与技术会议,聚焦授权模型、策略规范与访问控制实现。 |
 | CCF-C | [CCF会议](http://www.icccn.org/ICCCN27/) | ICCCN | 2027-02-19 | July 12-15, 2027 · Rome, Italy | 计算机网络 | IEEE 计算机通信与网络会议,涵盖网络协议、无线与移动网络、网络安全与网络应用。 |
 | CCF-C | [CCF会议](https://ieeecec.org/2027) | IEEE CEC | 2027-02-28 | July 25-28, 2027 · Edinburgh, Scotland, UK | 人工智能 | IEEE 进化计算大会,关注进化算法、群体智能与优化方法及应用。 |
+| CCF-C | [CCF会议](https://petsymposium.org/cfp27.php) | PETS | 2027-02-28 | July 19-24, 2027 · Delft, The Netherlands | 网络与信息安全 | 专注于隐私增强技术，涵盖匿名通信、数据保护及隐私度量等研究。 |
+| CCF-C | [CCF会议](https://acisp.org/) | ACISP | 2027-03-01 | July 7-10, 2027 · Melbourne, Australia | 网络与信息安全 | 澳大利亚信息安全与隐私会议,涵盖密码学、系统安全与隐私保护技术。 |
 | CCF-C | [CCF会议](https://2027.ieee-iros.org/) | IROS | 2027-03-01 | September 27 - October 1, 2027 · Florence, Italy | 人工智能 | IEEE/RSJ 智能机器人与系统会议,涵盖机器人感知、规划控制与人机协作。 |
 | CCF-C | [CCF会议](https://icdar2027.org/) | ICDAR | 2027-03-05 | August 18 - 22, 2027 · Kuala Lumpur, Malaysia | 人工智能 | 文档分析与识别会议,关注文字检测识别、版面分析与文档理解。 |
-| CCF-C | [CCF会议](https://conferences.sigappfr.org/apweb2027/) | APWeb-WAIM | 2027-03-07 | August 29-31, 2027 · Guiyang, China / Online | 数据库/数据挖掘/信息检索 | 亚太 Web 与大数据联合会议,涵盖 Web 数据管理、大数据分析、信息检索与数据挖掘。 |
 | CCF-C | [CCF会议](https://www.icpr2027.com/) | ICPR | 2027-03-08 | October 4-6 and 14-15, 2027 · Online | 人工智能 | 国际模式识别会议,涵盖模式识别、计算机视觉、机器学习与生物特征识别等方向。 |
 | CCF-C | [CCF会议](https://smiconf.github.io/2027/) | SMI | 2027-03-08 | June 21-25, 2027 · Singapore | 图形学与多媒体 | 形状建模国际会议,关注几何形状表示、建模与分析方法。 |
+| CCF-C | [CCF会议](https://conferences.sigappfr.org/apweb2027/) | APWeb-WAIM | 2027-03-09 | August 29-31, 2027 · Guiyang, China / Online | 数据库/数据挖掘/信息检索 | 亚太 Web 与大数据联合会议,涵盖 Web 数据管理、大数据分析、信息检索与数据挖掘。 |
 | CCF-C | [CCF会议](http://ic-icc.cn/2027/index.php) | ICIC | 2027-03-15 | July 22-26, 2027 · Jinan, China | 交叉/综合/新兴 | 国际智能计算会议,涵盖神经网络、进化计算、模式识别与生物信息学等智能计算方法与应用。 |
+| CCF-C | [CCF会议](https://e-nns.org/icann2027/) | ICANN | 2027-03-16 | August 24-27, 2027 · Linköping, Sweden | 人工智能 | 关注人工神经网络的理论与应用，涵盖深度学习、神经计算模型及智能系统等研究主题。 |
 | CCF-C | [CCF会议](https://2027.ieeeicip.org/) | ICIP | 2027-03-31 | November 29-December 3, 2027 · Singapore | 图形学与多媒体 | IEEE 图像处理国际会议,涵盖图像与视频处理、分析、压缩、复原与计算成像。 |
-| CCF-C | [CCF会议](https://ijcb2027.ieee-biometrics.org/) | IJCB | 2027-04-10 | September 13-17, 2027 · Foz do Iguaçu, Brazil | 人工智能 | 国际生物特征识别联合会议,关注人脸、指纹、虹膜等生物特征识别及其防伪与隐私问题。 |
+| CCF-C | [CCF会议](https://ijcb2027.ieee-biometrics.org/) | IJCB | 2027-04-09 | September 13-17, 2027 · Foz do Iguaçu, Brazil | 人工智能 | 国际生物特征识别联合会议,关注人脸、指纹、虹膜等生物特征识别及其防伪与隐私问题。 |
+| CCF-C | [CCF会议](https://sstdconf27.github.io/) | SSTD | 2027-04-11 | August 9-11, 2027 · Raleigh, North Carolina, USA | 数据库/数据挖掘/信息检索 | 关注空间与时间数据管理，涵盖时空数据库、空间索引、移动对象及地理信息处理等主题。 |
 | CCF-C | [CCF会议](https://cgs-network.org/cgi27/) | CGI | 2027-04-21 | July 5-9, 2027 · Cairns, Australia | 图形学与多媒体 | 计算机图形学国际会议,涵盖渲染、建模、动画与虚拟现实等图形技术。 |
 | CCF-C | [CCF会议](https://fscd-cade.science.ru.nl/) | FSCD | 2027-04-26 | August 23-26, 2027 · Nijmegen, Netherlands | 计算机科学理论 | 计算与演绎形式结构会议,关注重写系统、类型论、λ演算、证明论与形式化验证。 |
+| CCF-C | [CCF会议](https://www.prcv.cn/) | PRCV | 2027-06-10 | October 15-17, 2027 · Dunhuang, China | 图形学与多媒体 | 聚焦模式识别与计算机视觉领域，涵盖图像处理、目标检测、识别与理解等研究方向。 |
 
 ---
 
